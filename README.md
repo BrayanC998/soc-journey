@@ -1,2 +1,2 @@
 # soc-journey
-Mi camino a Analista SOC L1 – empezado el 21/12/2026
+Mi camino a Analista SOC L1 – empezado el 01/01/2026
